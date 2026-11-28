@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.ICT602_Assignment_WanAmeeraDianah"
+        parent="Theme.Material3.Light">
+
+        <item name="colorPrimary">@color/primary_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/dark_green</item>
+
+        <item name="colorSurface">@color/background</item>
+        <item name="colorSurfaceContainer">@color/light_green</item>
+        <item name="colorOnSurface">@color/dark_green</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/dark_green</item>
+        <item name="android:navigationBarColor">@color/background</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+    </style>
+
+</resources>

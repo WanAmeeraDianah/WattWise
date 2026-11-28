@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/itemMonth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="January"
+        android:textColor="#164E3D"
+        android:textStyle="bold"
+        android:textSize="18sp"/>
+
+    <TextView
+        android:id="@+id/itemFinalCost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="RM 57.29"
+        android:textColor="#176B50"
+        android:textSize="16sp"
+        android:layout_marginTop="6dp"/>
+
+</LinearLayout>
